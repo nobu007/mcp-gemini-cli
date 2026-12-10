@@ -7,3 +7,13 @@ Repository: mcp-gemini-cli
 - 親: business_operation_notes（jinno確定 2026-09-26）
 - 根拠: Gemini CLI の MCP ラッパーという開発ツール
 - 出典: contracts registry `registry/organization/repositories/mcp-gemini-cli.yaml` の spec.parent（contracts commit ecbc226）。2026-09-26 の一括レビュー表output/repo-parent-review-2026-09-26.md（ローカル output ディレクトリ）を jinno が現状案で承認。
+
+## tas-repository-standard
+
+- Status: confirmed
+- Relationship: consumer — 本リポは TAS 共有リポ運用標準の適用対象で、入口（AGENTS.md 配線、docs/GOAL.md, docs/MILESTONES.md, docs/DOT.md）を保持する。標準カタログと skill は tas-repository-standard が所有。
+- Responsibility: 共通ルールの正本は tas-repository-standard `registry/standards.yaml` と `skills/repository-standard-maintenance/SKILL.md`。本リポは目的・発火・作業入口の自前正本（SYSTEM_CONSTITUTION.md, AUTOMATION.md, docs/GOAL.md, docs/MILESTONES.md, docs/DOT.md）を所有する。
+- Canonical sources: tas-repository-standard registry/standards.yaml, skills/repository-standard-maintenance/SKILL.md（GitHub: jinno0/tas-repository-standard）
+- Change rule: 共有標準の改版時は TAS repository-standard-rollout が入口3ファイル（GOAL/MILESTONES/DOT）を同じ公開commitで再照合する。GOAL.md の `## Next Action` は MILESTONES.md の一意な `Status: ready` Work を指すこと。
+- Evidence: mcp-gemini-cli:AGENTS.md sha256:6c87ec8719a0ef944efa6569c0c51eb9cff27a3d8205715a5d7b6c4edd29c321
+- Evidence: mcp-gemini-cli:docs/DOT.md sha256:838af4c585a2ae9bf97795e38f2ce1109f172649d7d4e04627e3b78db8cc3c03

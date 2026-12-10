@@ -1,5 +1,10 @@
 # AGENTS.md - 汎用開発指示書
 
+## TAS リポジトリ標準
+
+- 共有標準の正本: [standards catalog](https://github.com/jinno0/tas-repository-standard/blob/main/registry/standards.yaml)（tas-repository-standard `registry/standards.yaml`）。共通ルールはここへ複製せず、標準と [repository-standard-maintenance skill](https://github.com/jinno0/tas-repository-standard/blob/main/skills/repository-standard-maintenance/SKILL.md) を参照する。
+- 作業入口: 現在のゴールは [GOAL](docs/GOAL.md)、実行単位は [MILESTONES](docs/MILESTONES.md)、worker 手順は [DOT](docs/DOT.md)、発火・停止は [AUTOMATION](AUTOMATION.md)、目的の正本は [SYSTEM_CONSTITUTION](SYSTEM_CONSTITUTION.md)。
+
 ## エラー予防プロトコル - SDEC×2SCV×ACR統合版
 
 ## 1. SDEC×2SCV×ACR コアロジック
