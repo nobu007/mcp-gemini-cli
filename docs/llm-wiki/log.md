@@ -14,3 +14,9 @@ contracts の llm-wiki-discipline 原則に基づき `docs/llm-wiki/` を新設�
 relations.md の親草案を確定版へ訂正した（親: business_operation_notes）。
 
 **Verification**: contracts registry `registry/organization/repositories/mcp-gemini-cli.yaml` の spec.parent と一致することを確認（contracts commit ecbc226、validate/lint 0 errors 済み）。
+
+## 2026-12-11 — TAS リポジトリ標準の適用（skill repository-standard-rollout）
+
+`docs/GOAL.md`・`docs/MILESTONES.md`・`docs/DOT.md` を新設し、AGENTS.md を共有標準へ配線した。GOAL の Next Action は ready Work `ms-001-reconcile-spec-init-ledger`（`.kiro` spec-init 台帳と実装証拠の照合）を指す。relations.md に tas-repository-standard との consumer 関係を追加。
+
+**Verification**: `docs/GOAL.md` の `## Next Action` が `MILESTONES.md#work-ms-001-reconcile-spec-init-ledger` への単一リンクで、同 revision の `### Work ms-001-reconcile-spec-init-ledger` が Status: ready・Task・Acceptance を持つことを確認。文書のみの変更で製品コード無変更。
