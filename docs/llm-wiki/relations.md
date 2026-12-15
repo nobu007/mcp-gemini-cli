@@ -20,4 +20,4 @@ Repository: mcp-gemini-cli
 - Evidence: mcp-gemini-cli:PURPOSE.md sha256:45b92167ea68171ce50fd83e5a2f8e437e1cf2344686956f2669a0dcaeaf1793
 - Evidence: mcp-gemini-cli:REPO_ENVIRONMENT.json sha256:524b974c60e662e6d8cf116bb210b098c1b45e248a082356980eb12380e76785
 - Evidence: mcp-gemini-cli:COMMIT_GUARD.json sha256:1cec5cdfd129803b67e5e68cdadb16680c859c15e2735f8e5a0931d8b026da23
-- Evidence: mcp-gemini-cli:tools/commit_guard.py sha256:65893e41d302fa22474e89c73ba46f70d85fb639e8d66e9c9f35f8bf63219b08
+- Evidence: mcp-gemini-cli:tools/commit_guard.py sha256:6500dd9caaecc17fcde89e5e433167c8645f0e13fd98c88f68a4e4da9c2e16ce
