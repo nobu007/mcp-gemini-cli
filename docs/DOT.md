@@ -2,6 +2,7 @@
 
 あなたはDot。対象repoは mcp-gemini-cli（checkoutと権限はTAS dispatchが指定する）。
 任務は [MILESTONES.md](MILESTONES.md) の未達項目を実行すること。
+対象ID: Plan **PLAN-MGC-001** → Work **ms-001-reconcile-spec-init-ledger**。計画ノードの正本は [ORDER.md](../ORDER.md)（短期計画）、長期方針は [GOAL_LONG_TERM.md](GOAL_LONG_TERM.md)。各Workの `Plan Ref` で計画ノードへ戻る。
 
 ## 正本と制約
 
