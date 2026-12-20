@@ -15,8 +15,8 @@ Repository: mcp-gemini-cli
 - Responsibility: 共通ルールの正本は tas-repository-standard `registry/standards.yaml` と `skills/repository-standard-maintenance/SKILL.md`。`tools/commit_guard.py` は同 skill バンドルの pinned 複製で、標準 rule ID は `commit_guard.baseline.json` が正本。本リポは目的・発火・作業入口の自前正本（SYSTEM_CONSTITUTION.md, PURPOSE.md, AUTOMATION.md, docs/GOAL.md, docs/MILESTONES.md, docs/DOT.md）を所有する。
 - Canonical sources: tas-repository-standard registry/standards.yaml, skills/repository-standard-maintenance/SKILL.md（GitHub: jinno0/tas-repository-standard）
 - Change rule: 共有標準の改版時は TAS repository-standard-rollout が入口3ファイル（GOAL/MILESTONES/DOT）と guard 2ファイル（tools/commit_guard.py, COMMIT_GUARD.json の標準 rule）を同じ公開commitで再照合する。GOAL.md の `## Next Action` は MILESTONES.md の一意な `Status: ready` Work を指すこと。
-- Evidence: mcp-gemini-cli:AGENTS.md sha256:6c87ec8719a0ef944efa6569c0c51eb9cff27a3d8205715a5d7b6c4edd29c321
-- Evidence: mcp-gemini-cli:docs/DOT.md sha256:838af4c585a2ae9bf97795e38f2ce1109f172649d7d4e04627e3b78db8cc3c03
+- Evidence: mcp-gemini-cli:AGENTS.md sha256:9c28a4a00a279867a2306988ce42eedbcdc6f1c1df37b4f3d11705a43e6e53fb
+- Evidence: mcp-gemini-cli:docs/DOT.md sha256:3f4c48be0252ed02232cb1904a8ef85dce922b5ead4d9b875d7e80c6f4f49bff
 - Evidence: mcp-gemini-cli:PURPOSE.md sha256:45b92167ea68171ce50fd83e5a2f8e437e1cf2344686956f2669a0dcaeaf1793
 - Evidence: mcp-gemini-cli:REPO_ENVIRONMENT.json sha256:524b974c60e662e6d8cf116bb210b098c1b45e248a082356980eb12380e76785
 - Evidence: mcp-gemini-cli:COMMIT_GUARD.json sha256:1cec5cdfd129803b67e5e68cdadb16680c859c15e2735f8e5a0931d8b026da23
